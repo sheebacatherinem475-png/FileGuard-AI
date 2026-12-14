@@ -1,0 +1,17 @@
+
+streamlit
+pandas
+numpy
+openpyxl
+xlrd
+plotly
+scikit-learn
+PyPDF2
+python-docx
+Pillow
+python-magic-bin
+python-multipart
+filetype
+oletools
+google-genai
+python-dotenv
